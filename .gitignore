@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.obsidian/
+
+# Local configs
+.claude/settings.local.json
+
+# Flutter/Xcode build artifacts
+build/
+
+# Project subfolders (factory output, not source)
+# Each kickstart/upgrade dynamically adds {project-name}/ here as the final step
+myliar/
